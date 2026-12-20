@@ -1,0 +1,95 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-20 13:02:09,125 [    INFO] Validating 66 files
+2026-12-20 13:02:25,773 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:02:26,597 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:02:27,412 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:02:27,776 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:02:28,794 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:02:30,009 [    INFO] [1/66] sub-25-3934/sub-25-3934_ses-27-3934-04Dec25-P9-VC-MNTB.nwb: OK
+2026-12-20 13:02:31,402 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:02:31,743 [    INFO] [2/66] sub-26-3939/sub-26-3939_ses-32-3939-20Jan26-P10-VC-SLN.nwb: OK
+2026-12-20 13:02:32,407 [    INFO] [3/66] sub-26-3944/sub-26-3944_ses-37-3944-27Apr26-P7-VC-SLN.nwb: OK
+2026-12-20 13:02:34,357 [    INFO] [4/66] sub-25-3926/sub-25-3926_ses-19-3926-11Sep25-P22-VC-MNTB.nwb: OK
+2026-12-20 13:02:35,271 [    INFO] [5/66] sub-25-5911/sub-25-5911_ses-50-5911-31jan25.nwb: OK
+2026-12-20 13:02:35,509 [    INFO] [6/66] sub-25-5933/sub-25-5933_ses-70-5933-23may25.nwb: OK
+2026-12-20 13:02:41,427 [    INFO] [7/66] sub-26-3956/sub-26-3956_ses-49-3956-31Jul26-P17-CC-SLN.nwb: OK
+2026-12-20 13:02:43,455 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:02:47,400 [    INFO] [8/66] sub-25-5916/sub-25-5916_ses-54-5916-feb21.nwb: OK
+2026-12-20 13:03:05,005 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 13:03:05,384 [    INFO] [9/66] sub-25-3915/sub-25-3915_ses-08-3915-14May25-P26.nwb: OK
+2026-12-20 13:03:16,146 [    INFO] [10/66] sub-26-3942/sub-26-3942_ses-35-3942-20Apr26-P7-VC-SLN.nwb: OK
+2026-12-20 13:03:17,941 [    INFO] [11/66] sub-26-3945/sub-26-3945_ses-38-3945-02Jul26-P10-VC-SLN.nwb: OK
+2026-12-20 13:03:21,957 [    INFO] [12/66] sub-25-5921/sub-25-5921_ses-59-5921-20mar25.nwb: OK
+2026-12-20 13:03:50,002 [    INFO] [13/66] sub-25-3917/sub-25-3917_ses-10-3917-21May25-P10.nwb: OK
+2026-12-20 13:04:02,943 [    INFO] [14/66] sub-25-5928/sub-25-5928_ses-66-5928-16apr25.nwb: OK
+2026-12-20 13:04:03,147 [    INFO] [15/66] sub-25-5929/sub-25-5929_ses-67-5929-23apr25.nwb: OK
+2026-12-20 13:04:07,083 [    INFO] [16/66] sub-26-3953/sub-26-3953_ses-46-3953-28Jul26-P14-CC-SLN.nwb: OK
+2026-12-20 13:04:15,737 [    INFO] [17/66] sub-25-3921/sub-25-3921_ses-14-3921-10Jul25-P25-voltage-clamp-sEPSC-and-eEPSC.nwb: OK
+2026-12-20 13:04:16,017 [    INFO] [18/66] sub-26-3952/sub-26-3952_ses-45-3952-22Jul26-P9-CC-SLN.nwb: OK
+2026-12-20 13:04:25,939 [    INFO] [19/66] sub-25-5918/sub-25-5918_ses-56-5918-mar5-SLN.nwb: OK
+2026-12-20 13:04:39,571 [    INFO] [20/66] sub-25-3929/sub-25-3929_ses-22-3929-04Oct25-P9-CC-SLN.nwb: OK
+2026-12-20 13:04:44,098 [    INFO] [21/66] sub-25-5934/sub-25-5934_ses-71-5934-28may25.nwb: OK
+2026-12-20 13:05:08,119 [    INFO] [22/66] sub-26-3955/sub-26-3955_ses-48-3955-30Jul26-P16-CC-SLN.nwb: OK
+2026-12-20 13:05:15,910 [    INFO] [23/66] sub-25-3935/sub-25-3935_ses-28-3935-09Dec25-P14-CC-SLN.nwb: OK
+2026-12-20 13:05:22,585 [    INFO] [24/66] sub-25-3924/sub-25-3924_ses-17-3924-09Sep25-P27-VC-MNTB.nwb: OK
+2026-12-20 13:05:25,750 [    INFO] [25/66] sub-26-3948/sub-26-3948_ses-41-3948-09Jul26-P17-VC-SLN.nwb: OK
+2026-12-20 13:05:32,943 [    INFO] [26/66] sub-25-3923/sub-25-3923_ses-16-3923-14Aug25-P16-VC-MNTB.nwb: OK
+2026-12-20 13:05:51,506 [    INFO] [27/66] sub-25-5920/sub-25-5920_ses-58-5920-mar14-DHPG-SLN.nwb: OK
+2026-12-20 13:05:57,602 [    INFO] [28/66] sub-26-3946/sub-26-3946_ses-39-3946-07Jul26-P15-VC-SLN.nwb: OK
+2026-12-20 13:05:59,359 [    INFO] [29/66] sub-25-5917/sub-25-5917_ses-55-5917-mar4.nwb: OK
+2026-12-20 13:06:13,149 [    INFO] [30/66] sub-25-3931/sub-25-3931_ses-24-3931-07Nov25-P19-CC-SLN-DHPG.nwb: OK
+2026-12-20 13:06:40,824 [    INFO] [31/66] sub-25-3939/sub-25-3939_ses-75-5939-17jun25.nwb: OK
+2026-12-20 13:06:57,035 [    INFO] [32/66] sub-25-3909/sub-25-3909_ses-02-3909-19Mar25.nwb: OK
+2026-12-20 13:06:59,800 [    INFO] [33/66] sub-25-3919/sub-25-3919_ses-12-3919-08Jul25-P23-voltage-clamp-sEPSC-and-eEPSC.nwb: OK
+2026-12-20 13:07:10,356 [    INFO] [34/66] sub-25-5936/sub-25-5936_ses-73-5936-3jun25.nwb: OK
+2026-12-20 13:07:13,527 [    INFO] [35/66] sub-25-3910/sub-25-3910_ses-03-3910-06Apr25.nwb: OK
+2026-12-20 13:07:46,604 [    INFO] [36/66] sub-25-5924/sub-25-5924_ses-62-5924-28mar25-2nd-exp.nwb: OK
+2026-12-20 13:07:47,358 [    INFO] [37/66] sub-25-3918/sub-25-3918_ses-11-3918-22May25-P11.nwb: OK
+2026-12-20 13:07:58,209 [    INFO] [38/66] sub-25-3925/sub-25-3925_ses-18-3925-10Sep25-P21-VC-MNTB.nwb: OK
+2026-12-20 13:08:08,661 [    INFO] [39/66] sub-25-3927/sub-25-3927_ses-20-3927-02Oct25-P7-CC-SLN.nwb: OK
+2026-12-20 13:08:17,352 [    INFO] [40/66] sub-25-3928/sub-25-3928_ses-21-3928-03Oct25-P8-CC-SLN.nwb: OK
+2026-12-20 13:08:22,855 [    INFO] [41/66] sub-25-5923/sub-25-5923_ses-61-5923-28mar25.nwb: OK
+2026-12-20 13:08:28,776 [    INFO] [42/66] sub-25-3938/sub-25-3938_ses-74-5938-16jun25.nwb: OK
+2026-12-20 13:08:37,656 [    INFO] [43/66] sub-25-3916/sub-25-3916_ses-09-3916-20May25-P9.nwb: OK
+2026-12-20 13:08:52,933 [    INFO] [44/66] sub-25-3937/sub-25-3937_ses-30-3937-11Dec25-P16-CC-SLN.nwb: OK
+2026-12-20 13:08:59,020 [    INFO] [45/66] sub-25-3932/sub-25-3932_ses-25-3932-02Dec25-P7-VC-MNTB.nwb: OK
+2026-12-20 13:09:03,823 [    INFO] [46/66] sub-25-5922/sub-25-5922_ses-60-5922-21mar25.nwb: OK
+2026-12-20 13:09:08,339 [    INFO] [47/66] sub-25-3920/sub-25-3920_ses-13-3920-09Jul25-P24-voltage-clamp-sEPSC-and-eEPSC.nwb: OK
+2026-12-20 13:09:15,375 [    INFO] [48/66] sub-25-5919/sub-25-5919_ses-57-5919-mar13.nwb: OK
+2026-12-20 13:10:06,561 [    INFO] [49/66] sub-25-3938/sub-25-3938_ses-31-3938-12Dec25-P17-CC-SLN.nwb: OK
+2026-12-20 13:10:14,982 [    INFO] [50/66] sub-25-5915/sub-25-5915_ses-53-5915-feb20.nwb: OK
+2026-12-20 13:10:18,720 [    INFO] [51/66] sub-25-3922/sub-25-3922_ses-15-3922-13Aug25-P15-VC-MNTB.nwb: OK
+2026-12-20 13:10:24,846 [    INFO] [52/66] sub-25-5932/sub-25-5932_ses-69-5932-22may25.nwb: OK
+2026-12-20 13:10:30,670 [    INFO] [53/66] sub-26-3954/sub-26-3954_ses-47-3954-29Jul26-P15-CC-SLN.nwb: OK
+2026-12-20 13:10:57,318 [    INFO] [54/66] sub-25-5931/sub-25-5931_ses-68-5931-2may25-2nd-exp.nwb: OK
+2026-12-20 13:11:09,305 [    INFO] [55/66] sub-25-3913/sub-25-3913_ses-06-3913-7May25-P19.nwb: OK
+2026-12-20 13:11:19,628 [    INFO] [56/66] sub-26-3947/sub-26-3947_ses-40-3947-08Jul26-P16-VC-SLN.nwb: OK
+2026-12-20 13:11:20,092 [    INFO] [57/66] sub-25-3911/sub-25-3911_ses-04-3911-07Apr25.nwb: OK
+2026-12-20 13:11:23,460 [    INFO] [58/66] sub-25-3912/sub-25-3912_ses-05-3912-08Apr25.nwb: OK
+2026-12-20 13:11:34,231 [    INFO] [59/66] sub-25-3933/sub-25-3933_ses-26-3933-03Dec25-P8-VC-MNTB.nwb: OK
+2026-12-20 13:11:34,817 [    INFO] [60/66] sub-25-5926/sub-25-5926_ses-64-5926-5apr25-2nd-exp.nwb: OK
+2026-12-20 13:11:35,110 [    INFO] [61/66] sub-26-3940/sub-26-3940_ses-33-3940-19Mar26-P33-VC-SLN.nwb: OK
+2026-12-20 13:11:38,967 [    INFO] [62/66] sub-25-5914/sub-25-5914_ses-52-5914-14feb25.nwb: OK
+2026-12-20 13:11:39,213 [    INFO] [63/66] sub-25-5935/sub-25-5935_ses-72-5935-2jun25.nwb: OK
+2026-12-20 13:11:42,592 [    INFO] [64/66] sub-25-3914/sub-25-3914_ses-07-3914-13May25-P25.nwb: OK
+2026-12-20 13:12:12,433 [    INFO] [65/66] sub-25-3908/sub-25-3908_ses-01-3908-18Mar25.nwb: OK
+2026-12-20 13:12:29,369 [    INFO] [66/66] sub-25-3936/sub-25-3936_ses-29-3936-10Dec25-P15-CC-SLN.nwb: OK
+2026-12-20 13:12:30,916 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 66
+By severity:
+  INFO: 66
+By validator:
+  dandi: 66
+By standard:
+  DANDI-LAYOUT: 66
+2026-12-20 13:12:30,916 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-13.02.06Z-4073.log
+2026-12-20 13:12:31,655 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-13.12.31Z-20809.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
